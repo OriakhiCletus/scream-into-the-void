@@ -1,0 +1,18 @@
+{
+  "name": "scream-into-the-void",
+  "version": "1.0.0",
+  "description": "Scream your final internet thoughts before the apocalypse",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "build": "echo 'No build step needed for Node.js server'"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.2"
+  },
+  "engines": {
+    "node": ">=18.x"
+  }
+}

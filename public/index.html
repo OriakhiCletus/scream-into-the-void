@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>💀 SCREAM INTO THE VOID 💀</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="glitch" data-text="💀 SCREAM INTO THE VOID 💀">💀 SCREAM INTO THE VOID 💀</h1>
+            <p class="subtitle">The internet is ending tomorrow. Scream your final thoughts.</p>
+            <p class="warning">⚠ WARNING: This app is cursed. Things may break beautifully. ⚠</p>
+        </header>
+
+        <div class="scream-interface">
+            <button id="screamBtn" class="scream-button">
+                🚨 PRESS TO SCREAM 🚨
+            </button>
+            <div id="screamMeter" class="scream-meter">
+                <div id="screamLevel" class="scream-level"></div>
+            </div>
+            <div id="screamStats" class="scream-stats">
+                Intensity: <span id="intensity">0</span>% | 
+                Duration: <span id="duration">0</span>s |
+                Chaos: <span id="chaosLevel">0</span>%
+            </div>
+            <div id="errorDisplay" class="error-display"></div>
+        </div>
+
+        <div class="void-container">
+            <h2>RECENT SCREAMS INTO THE VOID</h2>
+            <div class="void-controls">
+                <button id="refreshBtn" class="refresh-button">🔄 REFRESH VOID</button>
+                <button id="chaosBtn" class="chaos-button">🌪 INVOKE CHAOS</button>
+            </div>
+            <div id="void" class="void">
+                <div class="loading">Loading screams from the void...</div>
+            </div>
+        </div>
+
+        <div class="debug-info">
+            <h3>💀 DEBUG INFO (FOR MAXIMUM CURSEDNESS)</h3>
+            <div id="debugLog"></div>
+        </div>
+
+        <footer>
+            <p>Made with 💀 for Codepocalypse | Messages decay over time | Built to break beautifully</p>
+            <p class="server-status">Server status: <span id="serverStatus">Checking...</span></p>
+        </footer>
+    </div>
+
+    <!-- Cursed hidden elements that sometimes appear -->
+    <div id="cursedPopup" class="cursed-popup hidden">
+        <div class="popup-content">
+            <span class="close-popup">&times;</span>
+            <h3>💀 CURSED MESSAGE 💀</h3>
+            <p id="popupMessage"></p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
